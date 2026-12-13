@@ -22,7 +22,7 @@
                 <ul class="footer-list">
                     <li>Môn học: <strong>Lập trình ứng dụng web (Mã HP: 71ITSE30503)</strong></li>
                     <li>Đơn vị: <strong>Khoa CNTT - Trường Đại học Văn Lang</strong></li>
-                    <li>Sinh viên thực hiện: <strong>Dương Minh Thiện</strong> (PHP &amp; MySQL)</li>
+                    <li>Nhóm thực hiện: <strong>Dương Minh Thiện, Huỳnh Bảo Nguyên, Giang Nguyễn Minh Trí, Nguyễn Hoàng Long, Nguyễn Quốc Thịnh</strong> (PHP &amp; MySQL)</li>
                 </ul>
             </div>
         </div>
