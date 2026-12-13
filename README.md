@@ -2,7 +2,7 @@
 
 - **Môn học:** Lập trình ứng dụng web (Mã HP: `71ITSE30503`)
 - **Khoa:** Công nghệ Thông tin - Trường Đại học Văn Lang
-- **Sinh viên thực hiện:** Dương Minh Thiện
+- **Nhóm sinh viên thực hiện:** Dương Minh Thiện, Huỳnh Bảo Nguyên, Giang Nguyễn Minh Trí, Nguyễn Hoàng Long, Nguyễn Quốc Thịnh
 - **Email:** thien20071005@gmail.com
 - **Công nghệ sử dụng:** PHP, MySQL (MariaDB), HTML, CSS, JavaScript
 
